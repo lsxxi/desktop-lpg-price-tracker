@@ -20,8 +20,8 @@ Gelecek sürümler için fikirler. **Bu listedekilerin hiçbiri henüz uygulanma
 - English user interface / İngilizce arayüz
 - Optional "start with Windows" / İsteğe bağlı Windows ile başlatma
 - Single-instance protection / Uygulamanın iki kez açılmasını engelleme
-- Tested Windows executable (PyInstaller), only after the license question is settled / Lisans konusu netleştikten sonra test edilmiş EXE
+- Tested Windows executable (PyInstaller), GPL-3.0 compliant (source link + license included) / GPL-3.0 uyumlu, test edilmiş EXE
 
 ## Under consideration / Değerlendiriliyor
 
-- Migration from PyQt5 (GPL v3) to PySide6 (LGPL v3) for more license flexibility and a newer Chromium engine / Lisans esnekliği ve yeni Chromium için PySide6'ya geçiş
+- Migration from PyQt5 to Qt 6 (PyQt6 or PySide6) for a newer, still-maintained Chromium engine / Daha yeni ve güncellenen Chromium motoru için Qt 6'ya geçiş

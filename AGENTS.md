@@ -48,7 +48,7 @@ This file is the **single source of truth** for project rules. `CLAUDE.md` impor
 1. Never commit secrets, `.env`, `aygaz_config.json`, `aygaz_price_history.json`, logs, `.venv`, builds or personal data.
 2. Never force push, rewrite history, delete/rename the repository or change its visibility.
 3. Do not enable paid services or add paid dependencies.
-4. Do not add or change the license – the owner decides. Note: PyQt5 is GPL v3.
+4. The project is GPL-3.0 (`LICENSE`). Do not change the license; only add dependencies whose licenses are GPL-3.0 compatible.
 5. Do not add Aygaz logos/brand images; keep the "unofficial" disclaimers.
 6. Stay within the task; do not refactor unrelated code. Ask before large structural changes.
 7. Test before finishing (see below) and report failures honestly; never invent test results.

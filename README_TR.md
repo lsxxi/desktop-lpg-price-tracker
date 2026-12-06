@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/QtWebEngine-5.15-41CD52?style=flat-square&logo=qt&logoColor=white" alt="QtWebEngine 5.15">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11">
   <img src="https://img.shields.io/badge/S%C3%BCr%C3%BCm-1.0.0-informational?style=flat-square" alt="Sürüm 1.0.0">
-  <img src="https://img.shields.io/badge/Lisans-hen%C3%BCz%20se%C3%A7ilmedi-lightgrey?style=flat-square" alt="Lisans: henüz seçilmedi">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-GPL--3.0-blue?style=flat-square" alt="Lisans: GPL-3.0"></a>
 </p>
 
 > [!IMPORTANT]
@@ -228,8 +228,9 @@ Yapay zekâ kodlama ajanları [AGENTS.md](AGENTS.md) ile başlamalıdır.
 
 ## ⚖️ Lisans ve telif
 
-© 2026 Mustafa KIROĞLU. **Henüz açık kaynak lisansı seçilmedi – tüm hakları saklıdır.**
-Not: Uygulama **GPL v3 (veya ticari) lisanslı PyQt5 / PyQtWebEngine** kullanır. Uygulamanın, özellikle paketlenmiş bir EXE'nin herkese açık dağıtımı bu koşullara uymalıdır.
+© 2026 Mustafa KIROĞLU. Bu proje **GNU Genel Kamu Lisansı v3.0 (GPL-3.0)** ile lisanslanmıştır – bkz. [LICENSE](LICENSE).
+Yazılımı kullanabilir, inceleyebilir, değiştirebilir ve paylaşabilirsiniz; değiştirilmiş bir sürümü dağıtırsanız o sürüm de kaynak koduyla birlikte GPL-3.0 altında yayınlanmalıdır.
+GPL-3.0 seçilmesinin nedeni, uygulamanın kendisi de **GPL v3 lisanslı PyQt5 / PyQtWebEngine** üzerine kurulu olmasıdır.
 
 "Aygaz" ilgili sahibinin ticari markasıdır. Bu proje bağımsızdır ve resmî değildir. Ürün adları ve fiyatlar yayıncısına aittir; yalnızca kişisel fiyat takibi amacıyla herkese açık siteden okunur.
 

@@ -7,6 +7,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 
 ## [Unreleased]
 
+### Added / Eklendi
+- License: GNU General Public License v3.0 (`LICENSE`) / Lisans: GPL-3.0
+
 ## [1.0.0] - 2026-12-06
 
 First versioned release. The application existed before without version numbers; this release adds documentation and setup tooling. **The application source code (`*.py`) was not changed.**

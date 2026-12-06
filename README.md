@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/QtWebEngine-5.15-41CD52?style=flat-square&logo=qt&logoColor=white" alt="QtWebEngine 5.15">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11">
   <img src="https://img.shields.io/badge/Version-1.0.0-informational?style=flat-square" alt="Version 1.0.0">
-  <img src="https://img.shields.io/badge/License-not%20chosen%20yet-lightgrey?style=flat-square" alt="License: not chosen yet">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="License: GPL-3.0"></a>
 </p>
 
 > [!IMPORTANT]
@@ -228,8 +228,9 @@ AI coding agents should start with [AGENTS.md](AGENTS.md).
 
 ## ⚖️ License and copyright
 
-© 2026 Mustafa KIROĞLU. **No open-source license has been chosen yet – all rights reserved.**
-Note: this app uses **PyQt5 / PyQtWebEngine, which are licensed under GPL v3** (or a commercial license). Any public distribution of the app, especially a bundled executable, must respect those terms.
+© 2026 Mustafa KIROĞLU. This project is licensed under the **GNU General Public License v3.0** – see [LICENSE](LICENSE).
+You may use, study, change and share it; if you distribute a modified version, it must also be released under GPL-3.0 with its source code.
+GPL-3.0 was chosen because the app is built on **PyQt5 / PyQtWebEngine, which are GPL v3** themselves.
 
 "Aygaz" is a trademark of its respective owner. This project is independent and unofficial. Product names and prices belong to their publisher and are only read from the public website for personal price monitoring.
 

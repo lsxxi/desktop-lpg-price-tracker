@@ -32,8 +32,8 @@ Rules / Kurallar:
 
 ## License of contributions / Katkıların lisansı
 
-The project does not have an open-source license yet. Until one is chosen by the maintainer, please open an issue before investing time in larger pull requests.
-Projenin henüz açık kaynak lisansı yoktur. Lisans seçilene kadar büyük PR'lardan önce Issue açın.
+The project is licensed under **GPL-3.0** ([LICENSE](LICENSE)). By submitting a contribution you agree that it is released under the same license. For larger pull requests, please open an issue first.
+Proje **GPL-3.0** ile lisanslanmıştır. Gönderdiğiniz katkılar da aynı lisansla yayınlanır. Büyük PR'lardan önce lütfen Issue açın.
 
 ## AI coding agents / Yapay zekâ kodlama ajanları
 
