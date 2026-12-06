@@ -6,7 +6,7 @@
   <b>English</b> · <a href="README_TR.md">Türkçe</a>
 </p>
 
-<h1 align="center">LPG Price Tracker (Aygaz Fiyat İzleyici)</h1>
+<h1 align="center">LPG Price Tracker (Tüp Gaz Fiyat İzleyici)</h1>
 
 <p align="center">
   A Windows desktop app that watches LPG cylinder prices published on <b>aygaz.com.tr</b> for your province and district,<br>

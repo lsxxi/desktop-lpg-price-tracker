@@ -12,7 +12,7 @@ from PyQt5.QtWidgets import (
 )
 from PyQt5.QtWebEngineWidgets import QWebEngineView, QWebEngineScript
 
-from config import URL, DEFAULT_CHECK_INTERVAL, save_config
+from config import APP_NAME, UNOFFICIAL_NOTE, URL, DEFAULT_CHECK_INTERVAL, save_config
 from parser import (
     POLYFILL_JS, LOAD_CITIES_JS, LOAD_DISTRICTS_JS,
     get_select_city_js, get_select_district_and_save_js
@@ -60,7 +60,7 @@ class SetupDialog(QDialog):
         if _logger:
             _logger.info("Kurulum dialogu açıldı")
         
-        self.setWindowTitle("Aygaz Fiyat İzleyici - Kurulum")
+        self.setWindowTitle(f"{APP_NAME} - Kurulum")
         self.setFixedSize(500, 450)
         self.setWindowFlags(self.windowFlags() & ~Qt.WindowContextHelpButtonHint)
         
@@ -73,7 +73,7 @@ class SetupDialog(QDialog):
         layout.setContentsMargins(20, 20, 20, 20)
         
         # Başlık
-        title = QLabel("🔥 Aygaz Fiyat İzleyici Kurulumu")
+        title = QLabel(f"🔥 {APP_NAME} Kurulumu")
         title.setStyleSheet("""
             QLabel {
                 color: #E53935;
@@ -89,7 +89,13 @@ class SetupDialog(QDialog):
         desc.setStyleSheet("color: #666; font-size: 12px;")
         desc.setAlignment(Qt.AlignCenter)
         layout.addWidget(desc)
-        
+
+        # Resmî olmadığına dair not
+        note = QLabel(UNOFFICIAL_NOTE)
+        note.setStyleSheet("color: #9E9E9E; font-size: 10px;")
+        note.setAlignment(Qt.AlignCenter)
+        layout.addWidget(note)
+
         # Konum seçimi grubu
         location_group = QGroupBox("📍 Konum Seçimi")
         location_group.setStyleSheet("""
@@ -243,7 +249,7 @@ class SetupDialog(QDialog):
         """Aygaz sayfasını yükler"""
         if _logger:
             _logger.debug("Aygaz sayfası yükleniyor...", context={'url': URL})
-        self.status_label.setText("🌐 Aygaz sayfası yükleniyor...")
+        self.status_label.setText("🌐 aygaz.com.tr yükleniyor...")
         self.web.setUrl(QUrl(URL))
     
     def _on_page_loaded(self, ok):
@@ -490,8 +496,8 @@ class SettingsDialog(QDialog):
     def __init__(self, config, parent=None):
         super().__init__(parent)
         self.config = config
-        self.setWindowTitle("Aygaz Fiyat İzleyici - Ayarlar")
-        self.setFixedSize(400, 250)
+        self.setWindowTitle(f"{APP_NAME} - Ayarlar")
+        self.setFixedSize(420, 280)
         self.setWindowFlags(self.windowFlags() & ~Qt.WindowContextHelpButtonHint)
         
         self._setup_ui()
@@ -502,7 +508,7 @@ class SettingsDialog(QDialog):
         layout.setContentsMargins(20, 20, 20, 20)
         
         # Başlık
-        title = QLabel("🔥 Aygaz Fiyat İzleyici Ayarları")
+        title = QLabel(f"🔥 {APP_NAME} Ayarları")
         title.setStyleSheet("color: #E53935; font-size: 16px; font-weight: bold;")
         title.setAlignment(Qt.AlignCenter)
         layout.addWidget(title)
@@ -538,10 +544,17 @@ class SettingsDialog(QDialog):
         
         layout.addWidget(interval_group)
         layout.addStretch()
-        
+
+        # Resmî olmadığına dair not
+        note = QLabel(UNOFFICIAL_NOTE)
+        note.setStyleSheet("color: #9E9E9E; font-size: 10px;")
+        note.setAlignment(Qt.AlignCenter)
+        note.setWordWrap(True)
+        layout.addWidget(note)
+
         # Butonlar
         btn_layout = QHBoxLayout()
-        
+
         save_btn = QPushButton("✓ Kaydet")
         save_btn.setStyleSheet("""
             QPushButton {

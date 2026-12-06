@@ -9,7 +9,6 @@ Gelecek sürümler için fikirler. **Bu listedekilerin hiçbiri henüz uygulanma
 |---|---|
 | Change location in the Settings dialog | Konumu Ayarlar penceresinden değiştirme (şu an `aygaz_config.json` silinmeli) |
 | Fix border on pop-up labels | Bildirim penceresindeki yazı çerçevelerini düzeltme (`QFrame#container` seçicisi) |
-| Neutral app name in the UI | Arayüzde markadan bağımsız ad (ör. "Tüp Gaz Fiyat İzleyici") + "resmî değildir" notu |
 | Unit tests for `parse_price` / `format_price` and a saved HTML fixture for extraction | Fiyat ayrıştırma için birim testleri ve kayıtlı HTML ile çıkarma testi |
 
 ## Later / Daha sonra

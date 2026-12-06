@@ -69,8 +69,8 @@ class MSNPopupWidget(QWidget):
         # Header
         header_layout = QHBoxLayout()
         
-        # Aygaz kırmızı tema
-        title_label = QLabel("🔥 Aygaz Fiyat Takibi")
+        # Kırmızı tema
+        title_label = QLabel("🔥 Tüp Gaz Fiyat Takibi")
         title_label.setStyleSheet("""
             QLabel {
                 color: #E53935;

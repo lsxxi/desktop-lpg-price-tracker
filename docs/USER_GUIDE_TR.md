@@ -53,7 +53,7 @@ Bir kontrol genellikle 30–60 saniye sürer. Başarısız adımlar otomatik tek
 
 ## 6. Sistem tepsisi
 
-Tepsi simgesine (içinde "A" yazan kırmızı daire) sağ tıklayın:
+Tepsi simgesine (içinde "T" yazan kırmızı daire) sağ tıklayın:
 
 | Menü | İşlev |
 |---|---|

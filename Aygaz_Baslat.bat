@@ -1,9 +1,9 @@
 @echo off
 setlocal EnableExtensions
 chcp 65001 >nul
-title Aygaz Fiyat Izleyici
+title Tup Gaz Fiyat Izleyici
 rem ===========================================================================
-rem  Aygaz Fiyat Izleyici - Baslatici
+rem  Tup Gaz Fiyat Izleyici - Baslatici (resmi Aygaz uygulamasi degildir)
 rem  Konsol penceresi acmadan (pythonw ile) uygulamayi baslatir.
 rem  Gerekli paketler eksikse requirements.txt'den otomatik kurar.
 rem ===========================================================================

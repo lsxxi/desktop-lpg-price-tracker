@@ -53,7 +53,7 @@ The **Fiyat Geçmişi** tab lists the last 5 recorded prices of every product. T
 
 ## 6. System tray
 
-Right-click the tray icon (red circle with "A"):
+Right-click the tray icon (red circle with "T"):
 
 | Menu item | Action |
 |---|---|

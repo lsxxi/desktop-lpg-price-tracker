@@ -12,6 +12,9 @@ import json
 # SABİTLER
 # ══════════════════════════════════════════════════════════════════════════════
 
+APP_NAME = "Tüp Gaz Fiyat İzleyici"
+UNOFFICIAL_NOTE = "Resmî bir Aygaz uygulaması değildir · Fiyatlar aygaz.com.tr'den okunur"
+
 URL = "https://www.aygaz.com.tr/urunler"
 CONFIG_FILE = "aygaz_config.json"
 PRICE_HISTORY_FILE = "aygaz_price_history.json"

@@ -6,7 +6,7 @@
   <a href="README.md">English</a> · <b>Türkçe</b>
 </p>
 
-<h1 align="center">Aygaz Fiyat İzleyici (LPG Price Tracker)</h1>
+<h1 align="center">Tüp Gaz Fiyat İzleyici (LPG Price Tracker)</h1>
 
 <p align="center">
   <b>aygaz.com.tr</b> sitesinde yayınlanan tüp gaz fiyatlarını il ve ilçenize göre izleyen,<br>
@@ -39,7 +39,7 @@
 
 Türkiye'de tüp gaz fiyatları il ve ilçeye göre değişir ve zaman zaman güncellenir. Resmî site yalnızca seçtiğiniz konumun fiyatını gösterir ve fiyat değiştiğinde sizi uyarmaz.
 
-**Aygaz Fiyat İzleyici**, herkese açık `aygaz.com.tr/urunler` ürün sayfasını belirli aralıklarla arka planda kontrol eder, kayıtlı konumunuzun fiyatlarını okur ve bir değişiklik olduğunda size bildirir.
+**Tüp Gaz Fiyat İzleyici**, herkese açık `aygaz.com.tr/urunler` ürün sayfasını belirli aralıklarla arka planda kontrol eder, kayıtlı konumunuzun fiyatlarını okur ve bir değişiklik olduğunda size bildirir.
 
 ## 🧩 Çözdüğü problemler
 

@@ -497,7 +497,7 @@ class DebugLogger:
         
         lines = [
             "═" * 70,
-            "🔍 DEBUG LOG - Aygaz Fiyat İzleyici",
+            "🔍 DEBUG LOG - Tüp Gaz Fiyat İzleyici",
             f"📊 Debug Modu: {'AKTİF ✅' if self._debug_mode else 'DEVRE DIŞI ❌'}",
             f"📈 Toplam Kayıt: {len(self._entries)} | Gösterilen: {len(entries)}",
             "═" * 70,

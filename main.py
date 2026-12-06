@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Aygaz Fiyat İzleyici - Ana Uygulama
+Tüp Gaz Fiyat İzleyici - Ana Uygulama (resmî Aygaz uygulaması değildir)
 ────────────────────────────────────────────────────────────────────────────────
 ÖZELLİKLER:
     • Konum (İl/İlçe) seçimi ile tüp fiyatları
@@ -30,7 +30,7 @@ from PyQt5.QtWebEngineWidgets import QWebEngineView, QWebEngineScript
 
 # Yerel modüller
 from config import (
-    URL, DEFAULT_CHECK_INTERVAL,
+    APP_NAME, URL, DEFAULT_CHECK_INTERVAL,
     load_config, load_price_history, save_price_history
 )
 from utils import parse_price, format_price, get_image_loader, create_placeholder_pixmap
@@ -93,7 +93,7 @@ class MainWindow(QMainWindow):
         self.logger = get_logger()
         self.logger.info("Ana pencere başlatılıyor", context={'config': config})
 
-        self.setWindowTitle("Aygaz Fiyat İzleyici")
+        self.setWindowTitle(APP_NAME)
         self.resize(900, 650)
         self.setMinimumSize(700, 500)
         
@@ -138,7 +138,7 @@ class MainWindow(QMainWindow):
         """System tray'i ayarlar"""
         self.tray_icon = QSystemTrayIcon(self)
         
-        # Aygaz kırmızı ikon
+        # Kırmızı daire ikon ("T" = Tüp gaz)
         icon_pixmap = QPixmap(32, 32)
         icon_pixmap.fill(Qt.transparent)
         painter = QPainter(icon_pixmap)
@@ -148,11 +148,11 @@ class MainWindow(QMainWindow):
         painter.drawEllipse(2, 2, 28, 28)
         painter.setPen(QColor("#FFFFFF"))
         painter.setFont(QFont("Arial", 14, QFont.Bold))
-        painter.drawText(icon_pixmap.rect(), Qt.AlignCenter, "A")
+        painter.drawText(icon_pixmap.rect(), Qt.AlignCenter, "T")
         painter.end()
-        
+
         self.tray_icon.setIcon(QIcon(icon_pixmap))
-        self.tray_icon.setToolTip("Aygaz Fiyat İzleyici")
+        self.tray_icon.setToolTip(APP_NAME)
         
         # Tray menüsü
         tray_menu = QMenu()
@@ -200,7 +200,7 @@ class MainWindow(QMainWindow):
         # Header
         header_layout = QHBoxLayout()
         
-        title = QLabel("🔥 Aygaz Fiyat İzleyici")
+        title = QLabel(f"🔥 {APP_NAME}")
         title.setStyleSheet("""
             QLabel {
                 color: #E53935;
@@ -460,7 +460,7 @@ class MainWindow(QMainWindow):
         self.check_btn.setEnabled(False)
         self.progress.setVisible(True)
         self.progress.setRange(0, 0)
-        self.status_label.setText("🌐 Aygaz sayfası yükleniyor...")
+        self.status_label.setText("🌐 aygaz.com.tr yükleniyor...")
 
         self.watchdog_timer.start(CHECK_TIMEOUT_MS)
         self._load_page()
@@ -683,7 +683,7 @@ class MainWindow(QMainWindow):
         products_with_price = [p for p in products if p.get('has_price')]
         
         self.tray_icon.showMessage(
-            "Aygaz Fiyat İzleyici",
+            APP_NAME,
             f"✅ {len(products)} ürün yüklendi. Arka planda izleme aktif.",
             QSystemTrayIcon.Information,
             2000
@@ -745,7 +745,7 @@ class MainWindow(QMainWindow):
     def _update_history_display(self):
         """Fiyat geçmişi görüntüsünü günceller"""
         text = "═" * 60 + "\n"
-        text += "📈 AYGAZ FİYAT GEÇMİŞİ\n"
+        text += "📈 FİYAT GEÇMİŞİ (kaynak: aygaz.com.tr)\n"
         text += "═" * 60 + "\n\n"
         
         for name, data in self.price_history.items():
@@ -851,7 +851,7 @@ class MainWindow(QMainWindow):
     def _minimize_to_tray(self):
         self.hide()
         self.tray_icon.showMessage(
-            "Aygaz Fiyat İzleyici",
+            APP_NAME,
             "Uygulama arka planda çalışmaya devam ediyor.",
             QSystemTrayIcon.Information,
             2000
@@ -928,11 +928,11 @@ class MainWindow(QMainWindow):
         painter.drawEllipse(2, 2, 28, 28)
         painter.setPen(QColor("#FFFFFF"))
         painter.setFont(QFont("Arial", 14, QFont.Bold))
-        painter.drawText(icon_pixmap.rect(), Qt.AlignCenter, "D" if debug_enabled else "A")
+        painter.drawText(icon_pixmap.rect(), Qt.AlignCenter, "D" if debug_enabled else "T")
         painter.end()
-        
+
         self.tray_icon.setIcon(QIcon(icon_pixmap))
-        self.tray_icon.setToolTip(f"Aygaz Fiyat İzleyici {'[DEBUG]' if debug_enabled else ''}")
+        self.tray_icon.setToolTip(f"{APP_NAME} {'[DEBUG]' if debug_enabled else ''}")
     
     def _on_debug_checkbox_changed(self, state):
         """Debug checkbox değiştiğinde"""
@@ -1013,12 +1013,12 @@ def main():
     # Debug logger başlat
     logger = get_logger()
     logger.info("═" * 50)
-    logger.info("🔥 AYGAZ FİYAT İZLEYİCİ BAŞLATILIYOR")
+    logger.info(f"🔥 {APP_NAME} başlatılıyor")
     logger.info("═" * 50)
     
     try:
         app = QApplication(sys.argv)
-        app.setApplicationName("Aygaz Fiyat İzleyici")
+        app.setApplicationName(APP_NAME)
         app.setQuitOnLastWindowClosed(False)
         
         # Stil
