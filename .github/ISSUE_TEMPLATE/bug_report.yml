@@ -1,0 +1,46 @@
+name: Bug report / Hata bildirimi
+description: Something does not work as expected / Bir şey beklendiği gibi çalışmıyor
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not attach `aygaz_config.json`, your price history or personal data.**
+        **`aygaz_config.json`, fiyat geçmişi veya kişisel veri eklemeyin.**
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Ne oldu?
+      description: Include the status-bar message if there is one. / Varsa durum satırındaki mesajı yazın.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Tekrar üretme adımları
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: input
+    id: lastworked
+    attributes:
+      label: When did price reading last work? / Fiyat okuma en son ne zaman çalıştı?
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows sürümü
+      placeholder: Windows 11 23H2
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version (`python --version`)
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Debug log export (optional) / Debug log (isteğe bağlı)
+      description: Debug Log tab → Export. Remove private details first. / Özel bilgileri önce silin.
+      render: text

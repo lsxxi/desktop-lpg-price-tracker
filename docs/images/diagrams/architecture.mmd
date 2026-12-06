@@ -1,0 +1,15 @@
+%% Source of docs/images/diagrams/architecture.svg (also embedded in docs/ARCHITECTURE.md)
+flowchart LR
+    U([User]) -->|first start| SD[SetupDialog<br/>dialogs.py]
+    U -->|tray menu| MW[MainWindow<br/>main.py]
+    SD -->|save| CFG[(aygaz_config.json)]
+    MW -->|every N minutes| WV[Hidden QWebEngineView]
+    WV -->|loads| SITE[(aygaz.com.tr/urunler)]
+    WV -->|runs JS from| PR[parser.py<br/>location + product extraction]
+    PR -. async JS .- WT[webtasks.py<br/>run_async_js]
+    MW --> PH[(aygaz_price_history.json)]
+    MW --> TBL[Products table]
+    MW --> POP[MSNPopupWidget<br/>popup.py]
+    MW --> TRAY[System tray icon]
+    MW --> IMG[AsyncImageLoader<br/>utils.py]
+    MW --> LOG[DebugLogger<br/>debug.py] --> LF[(aygaz_debug.log)]

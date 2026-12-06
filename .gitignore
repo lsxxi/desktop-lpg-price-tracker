@@ -1,0 +1,42 @@
+# ── Local user data (personal location, scraped history, logs) ── NEVER commit
+aygaz_config.json
+aygaz_price_history.json
+aygaz_debug.log
+aygaz_debug.log.*
+aygaz_debug_export_*.txt
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ── Virtual environments ──
+.venv/
+venv/
+env/
+
+# ── Build / packaging (publish builds as GitHub Releases) ──
+build/
+dist/
+*.spec
+*.exe
+*.zip
+
+# ── Secrets (the app uses none; kept as a safety net) ──
+.env
+.env.*
+*.pem
+*.key
+
+# ── Backups / temp ──
+*.bak
+*.tmp
+*.old
+~$*
+
+# ── Editors / OS ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

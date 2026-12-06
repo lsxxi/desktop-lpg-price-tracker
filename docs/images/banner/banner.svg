@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="LPG Price Tracker – unofficial Windows desktop app that monitors LPG cylinder prices published on aygaz.com.tr">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="20" fill="url(#bg)"/>
+
+  <!-- generic gas cylinder icon -->
+  <g transform="translate(96,78)">
+    <rect x="44" y="0" width="52" height="22" rx="6" fill="#94a3b8"/>
+    <rect x="60" y="-14" width="20" height="16" rx="4" fill="#cbd5e1"/>
+    <rect x="0" y="20" width="140" height="190" rx="54" fill="url(#cyl)"/>
+    <rect x="0" y="92" width="140" height="10" fill="#0f172a" opacity="0.35"/>
+    <rect x="18" y="206" width="104" height="14" rx="5" fill="#64748b"/>
+  </g>
+
+  <!-- title -->
+  <text x="300" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#f8fafc">LPG Price Tracker</text>
+  <text x="302" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#cbd5e1">Desktop price monitor for LPG cylinders listed on aygaz.com.tr</text>
+  <text x="302" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#94a3b8">Tüp gaz fiyat izleyici · System tray · Change alerts · Price history</text>
+
+  <!-- tags -->
+  <g font-family="Consolas, Menlo, monospace" font-size="18" fill="#e2e8f0">
+    <rect x="302" y="266" width="112" height="36" rx="18" fill="#334155"/><text x="358" y="290" text-anchor="middle">Windows</text>
+    <rect x="426" y="266" width="104" height="36" rx="18" fill="#334155"/><text x="478" y="290" text-anchor="middle">Python</text>
+    <rect x="542" y="266" width="96" height="36" rx="18" fill="#334155"/><text x="590" y="290" text-anchor="middle">PyQt5</text>
+    <rect x="650" y="266" width="128" height="36" rx="18" fill="#7c2d12"/><text x="714" y="290" text-anchor="middle" fill="#fed7aa">Unofficial</text>
+  </g>
+
+  <!-- small price chart -->
+  <g transform="translate(980,96)">
+    <rect width="220" height="170" rx="14" fill="#0b1220" stroke="#334155"/>
+    <polyline points="20,120 60,112 100,118 140,80 180,88 200,60" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="200" cy="60" r="7" fill="#f97316"/>
+    <line x1="20" y1="142" x2="200" y2="142" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#94a3b8">price history</text>
+  </g>
+</svg>

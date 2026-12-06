@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-label="Architecture: MainWindow drives a hidden QWebEngineView that loads aygaz.com.tr, runs extraction JavaScript from parser.py, and stores results in local JSON files">
+  <style>
+    .box{fill:#ffffff;stroke:#475569;stroke-width:1.5}
+    .core{fill:#e0f2fe;stroke:#0369a1;stroke-width:2}
+    .ext{fill:#fef3c7;stroke:#b45309;stroke-width:1.5}
+    .file{fill:#f1f5f9;stroke:#64748b;stroke-width:1.5}
+    .t{font:600 15px 'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .s{font:13px 'Segoe UI',Arial,sans-serif;fill:#475569}
+    .a{stroke:#334155;stroke-width:1.8;fill:none;marker-end:url(#arr)}
+    .lbl{font:12px 'Segoe UI',Arial,sans-serif;fill:#334155}
+  </style>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+  <rect width="1100" height="520" fill="#f8fafc" rx="12"/>
+  <text x="30" y="40" style="font:700 20px 'Segoe UI',Arial,sans-serif;fill:#0f172a">LPG Price Tracker – Architecture</text>
+
+  <!-- UI layer -->
+  <rect class="box" x="30" y="80" width="200" height="64" rx="8"/><text class="t" x="46" y="106">SetupDialog</text><text class="s" x="46" y="128">dialogs.py · first start</text>
+  <rect class="box" x="30" y="170" width="200" height="64" rx="8"/><text class="t" x="46" y="196">SettingsDialog</text><text class="s" x="46" y="218">dialogs.py · interval</text>
+  <rect class="core" x="300" y="150" width="230" height="104" rx="10"/><text class="t" x="318" y="180">MainWindow</text><text class="s" x="318" y="202">main.py · timers, table,</text><text class="s" x="318" y="220">history, tray, retries,</text><text class="s" x="318" y="238">watchdog (120 s)</text>
+  <rect class="box" x="300" y="300" width="230" height="56" rx="8"/><text class="t" x="318" y="324">MSNPopupWidget</text><text class="s" x="318" y="344">popup.py · price alerts</text>
+  <rect class="box" x="300" y="380" width="230" height="56" rx="8"/><text class="t" x="318" y="404">System tray icon</text><text class="s" x="318" y="424">show · check · debug · quit</text>
+
+  <!-- engine -->
+  <rect class="core" x="600" y="80" width="230" height="80" rx="10"/><text class="t" x="618" y="108">Hidden QWebEngineView</text><text class="s" x="618" y="130">+ ES2021 polyfill</text><text class="s" x="618" y="148">(injected at DocumentCreation)</text>
+  <rect class="box" x="600" y="190" width="230" height="80" rx="8"/><text class="t" x="618" y="216">parser.py</text><text class="s" x="618" y="238">location selection JS</text><text class="s" x="618" y="256">product/price extraction JS</text>
+  <rect class="box" x="600" y="300" width="230" height="56" rx="8"/><text class="t" x="618" y="324">webtasks.py</text><text class="s" x="618" y="344">run_async_js (poll results)</text>
+  <rect class="box" x="600" y="380" width="230" height="56" rx="8"/><text class="t" x="618" y="404">utils.py</text><text class="s" x="618" y="424">async images · price parsing</text>
+
+  <!-- external / files -->
+  <rect class="ext" x="890" y="80" width="180" height="64" rx="8"/><text class="t" x="906" y="106">aygaz.com.tr</text><text class="s" x="906" y="128">/urunler (public page)</text>
+  <rect class="file" x="890" y="190" width="180" height="48" rx="6"/><text class="s" x="904" y="219">aygaz_config.json</text>
+  <rect class="file" x="890" y="258" width="180" height="48" rx="6"/><text class="s" x="904" y="287">aygaz_price_history.json</text>
+  <rect class="file" x="890" y="326" width="180" height="48" rx="6"/><text class="s" x="904" y="355">aygaz_debug.log</text>
+  <rect class="box" x="890" y="394" width="180" height="48" rx="6"/><text class="s" x="904" y="423">debug.py · DebugLogger</text>
+
+  <!-- arrows -->
+  <path class="a" d="M230 112 H265 V180 H298"/>
+  <path class="a" d="M230 202 H298"/>
+  <path class="a" d="M530 180 H560 V120 H598"/><text class="lbl" x="536" y="110">every N min</text>
+  <path class="a" d="M830 112 H888"/><text class="lbl" x="840" y="102">loads</text>
+  <path class="a" d="M715 188 V162"/>
+  <path class="a" d="M715 298 V272"/>
+  <path class="a" d="M415 256 V298"/>
+  <path class="a" d="M300 250 H280 V408 H298"/>
+  <path class="a" d="M530 230 H570 V408 H598"/>
+  <path class="a" d="M530 214 H585 V180 H860 V282 H888"/><text class="lbl" x="866" y="250">save</text>
+  <path class="a" d="M140 80 V60 H980 V188"/><text class="lbl" x="700" y="54">save settings</text>
+  <path class="a" d="M980 392 V376"/>
+</svg>

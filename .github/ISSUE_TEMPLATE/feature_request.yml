@@ -1,0 +1,20 @@
+name: Feature request / Özellik önerisi
+description: Suggest an idea / Bir fikir önerin
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Please check ROADMAP.md first. / Lütfen önce ROADMAP.md dosyasına bakın.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Sorun
+      description: What are you trying to do? / Ne yapmak istiyorsunuz?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution / Önerilen çözüm
+    validations:
+      required: true

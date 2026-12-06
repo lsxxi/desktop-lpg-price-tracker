@@ -1,0 +1,17 @@
+{
+  "Demo Product – 12 kg Home Cylinder": {
+    "history": [
+      { "price": 1090.0, "timestamp": "2026-12-01T09:00:00" },
+      { "price": 1090.0, "timestamp": "2026-12-01T21:00:00" },
+      { "price": 1045.0, "timestamp": "2026-12-02T09:00:00" }
+    ],
+    "last_price": 1045.0
+  },
+  "Demo Product – 2 kg Camping Cylinder": {
+    "history": [
+      { "price": 640.0, "timestamp": "2026-12-01T09:00:00" },
+      { "price": 640.0, "timestamp": "2026-12-02T09:00:00" }
+    ],
+    "last_price": 640.0
+  }
+}
