@@ -22,7 +22,7 @@
 
   <!-- title -->
   <text x="300" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#f8fafc">LPG Price Tracker</text>
-  <text x="302" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#cbd5e1">Desktop price monitor for LPG cylinders listed on aygaz.com.tr</text>
+  <text x="302" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#cbd5e1">Monitors LPG cylinder prices listed on aygaz.com.tr</text>
   <text x="302" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#94a3b8">Tüp gaz fiyat izleyici · System tray · Change alerts · Price history</text>
 
   <!-- tags -->

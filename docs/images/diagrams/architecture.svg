@@ -36,7 +36,7 @@
   <!-- arrows -->
   <path class="a" d="M230 112 H265 V180 H298"/>
   <path class="a" d="M230 202 H298"/>
-  <path class="a" d="M530 180 H560 V120 H598"/><text class="lbl" x="536" y="110">every N min</text>
+  <path class="a" d="M530 180 H560 V120 H598"/><text class="lbl" x="540" y="112">timer</text>
   <path class="a" d="M830 112 H888"/><text class="lbl" x="840" y="102">loads</text>
   <path class="a" d="M715 188 V162"/>
   <path class="a" d="M715 298 V272"/>
