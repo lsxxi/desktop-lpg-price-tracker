@@ -29,11 +29,11 @@
 
 ## 📑 Contents
 
-- [Purpose](#-purpose) · [Problems it solves](#-problems-it-solves) · [Features](#-features) · [Screenshots](#-screenshots)
+- [Purpose](#-purpose) · [Problems it solves](#-problems-it-solves) · [Features](#-features) · [Screenshots](#️-screenshots)
 - [System requirements](#-system-requirements) · [Installation](#-installation) · [Quick start](#-quick-start) · [Usage examples](#-usage-examples)
-- [Technologies](#-technologies) · [Architecture](#-architecture) · [Project structure](#-project-structure)
-- [Troubleshooting](#-troubleshooting) · [Known limitations](#-known-limitations) · [Roadmap](#-roadmap)
-- [Contributing](#-contributing) · [License](#-license-and-copyright) · [Developer](#-developer)
+- [Technologies](#️-technologies) · [Architecture](#️-architecture) · [Project structure](#-project-structure)
+- [Troubleshooting](#-troubleshooting) · [Known limitations](#️-known-limitations) · [Roadmap](#️-roadmap)
+- [Contributing](#-contributing) · [License](#️-license-and-copyright) · [Developer](#-developer)
 
 ## 🎯 Purpose
 
