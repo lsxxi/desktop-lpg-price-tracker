@@ -24,6 +24,8 @@
 
 > [!IMPORTANT]
 > **Unofficial project.** This software is **not** made, endorsed or supported by Aygaz A.Ş. "Aygaz" is a trademark of its owner and is used here only to describe which public website the app reads. Prices shown by the app are copied from the public website and may be delayed or wrong; always confirm prices with your dealer.
+>
+> **For personal, non-commercial use only.** Product names, prices and images on the website belong to Aygaz A.Ş. and are not covered by this project's license.
 
 ---
 
@@ -232,7 +234,7 @@ AI coding agents should start with [AGENTS.md](AGENTS.md).
 You may use, study, change and share it; if you distribute a modified version, it must also be released under GPL-3.0 with its source code.
 GPL-3.0 was chosen because the app is built on **PyQt5 / PyQtWebEngine, which are GPL v3** themselves.
 
-"Aygaz" is a trademark of its respective owner. This project is independent and unofficial. Product names and prices belong to their publisher and are only read from the public website for personal price monitoring.
+"Aygaz" is a trademark of its respective owner. This project is independent and unofficial. Product names, prices and images belong to Aygaz A.Ş.; the website's legal notice allows personal copies but forbids commercial use. The app only reads them from the public website for **personal, non-commercial** price monitoring and stores them on your own computer; this repository contains none of that content (screenshots use synthetic data and placeholder images). The GPL-3.0 license covers this project's code only, not the website's content.
 
 Security: see [SECURITY.md](SECURITY.md).
 

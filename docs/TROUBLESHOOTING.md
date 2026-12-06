@@ -17,7 +17,7 @@ Each entry: **symptom** → cause → fix. / Her madde: **belirti** → neden �
 |---|---|
 | Double-clicking `run.bat` shows nothing | The app may already be running in the tray, or start failed silently (`pythonw`). Run `.\.venv\Scripts\python.exe main.py` in PowerShell to see the error. / Uygulama tepside olabilir; hatayı görmek için `python main.py` ile başlatın. |
 | Two tray icons | The app was started twice. Quit one via **Çıkış**. / Uygulama iki kez başlatıldı. |
-| Setup dialog shows *İl listesi alınamadı* | Site unreachable or its location form changed. Check that <https://www.aygaz.com.tr/urunler> opens in a browser; if yes, open an issue. / Site erişilemiyor veya konum formu değişti. |
+| Setup dialog shows *İl listesi alınamadı* | Site unreachable or its location form changed. Check that the products page (`www.aygaz.com.tr/urunler`) opens in a browser; if yes, open an issue. / Site erişilemiyor veya konum formu değişti; ürünler sayfasının tarayıcıda açıldığını kontrol edin. |
 
 ## Price checks / Fiyat kontrolü
 

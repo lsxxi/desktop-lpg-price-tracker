@@ -24,6 +24,8 @@
 
 > [!IMPORTANT]
 > **Resmî olmayan proje.** Bu yazılım Aygaz A.Ş. tarafından geliştirilmemiş, onaylanmamış ve desteklenmemektedir. "Aygaz" ilgili sahibinin ticari markasıdır; burada yalnızca uygulamanın hangi herkese açık web sitesini okuduğunu belirtmek için kullanılır. Uygulamanın gösterdiği fiyatlar herkese açık siteden alınır, gecikmeli veya hatalı olabilir; fiyatı her zaman bayinizden teyit edin.
+>
+> **Yalnızca kişisel ve ticari olmayan kullanım içindir.** Sitedeki ürün adları, fiyatlar ve görseller Aygaz A.Ş.'ye aittir ve bu projenin lisansı kapsamında değildir.
 
 ---
 
@@ -232,7 +234,7 @@ Yapay zekâ kodlama ajanları [AGENTS.md](AGENTS.md) ile başlamalıdır.
 Yazılımı kullanabilir, inceleyebilir, değiştirebilir ve paylaşabilirsiniz; değiştirilmiş bir sürümü dağıtırsanız o sürüm de kaynak koduyla birlikte GPL-3.0 altında yayınlanmalıdır.
 GPL-3.0 seçilmesinin nedeni, uygulamanın kendisi de **GPL v3 lisanslı PyQt5 / PyQtWebEngine** üzerine kurulu olmasıdır.
 
-"Aygaz" ilgili sahibinin ticari markasıdır. Bu proje bağımsızdır ve resmî değildir. Ürün adları ve fiyatlar yayıncısına aittir; yalnızca kişisel fiyat takibi amacıyla herkese açık siteden okunur.
+"Aygaz" ilgili sahibinin ticari markasıdır. Bu proje bağımsızdır ve resmî değildir. Ürün adları, fiyatlar ve görseller Aygaz A.Ş.'ye aittir; sitenin yasal uyarısı kişisel kopyaya izin verir, ticari kullanımı yasaklar. Uygulama bunları yalnızca **kişisel ve ticari olmayan** fiyat takibi için herkese açık siteden okur ve sizin bilgisayarınızda saklar; bu depoda bu içeriklerin hiçbiri yoktur (ekran görüntülerinde sentetik veri ve yer tutucu görseller kullanılmıştır). GPL-3.0 lisansı yalnızca bu projenin kodunu kapsar, sitenin içeriğini kapsamaz.
 
 Güvenlik: [SECURITY.md](SECURITY.md)
 

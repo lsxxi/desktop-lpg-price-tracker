@@ -32,6 +32,7 @@ First versioned release. The application existed before without version numbers;
 ### Added (repository) / Eklendi (depo)
 - License: GNU General Public License v3.0 (`LICENSE`) / Lisans: GPL-3.0
 - `setup.bat` (virtual environment + dependencies) and `run.bat` (launcher using `.venv`)
+- README note: personal, non-commercial use; website content belongs to Aygaz A.Ş. / Kişisel ve ticari olmayan kullanım notu
 - `.gitignore` excluding personal data, logs, virtual environments and builds
 - Bilingual documentation: README, installation guide, user guide, architecture, troubleshooting
 - `SECURITY.md`, `CONTRIBUTING.md`, `ROADMAP.md`, `AGENTS.md`, `CLAUDE.md`, issue templates
